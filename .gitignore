@@ -8,6 +8,7 @@ node_modules/
 build/
 
 .vscode
+.obsidian
 __pycache__/
 
 # Swap
