@@ -33,8 +33,8 @@
       max-width: 30em;
     }
     .item img, .item video {
-      width: auto; height: auto;
-      max-width: 24em; max-height: 24em;
+      width: min(24em, 24em * var(--w)/var(--h), 1px * var(--w));
+      height: auto;
     }
     .item audio {
       max-width: 18em;
@@ -69,21 +69,15 @@
     <div class="plantbed">
       <div class="item">
         <h3><a href="DSCF5070.jpg">DSCF5070.jpg</a> (1.49MB)</h3>
-        <a href="DSCF5070.jpg">
-          <img src="DSCF5070.jpg" decoding="async" alt="DSCF5070.jpg" width="3000" height="2000">
-        </a>
+        <a href="DSCF5070.jpg"><img src="DSCF5070.jpg" decoding="async" alt="DSCF5070.jpg" width="3000" height="2000" style="--w:3000; --h:2000"></a>
       </div>
       <div class="item">
         <h3><a href="DSCF5076.jpg">DSCF5076.jpg</a> (1.55MB)</h3>
-        <a href="DSCF5076.jpg">
-          <img src="DSCF5076.jpg" decoding="async" alt="DSCF5076.jpg" width="3000" height="2000">
-        </a>
+        <a href="DSCF5076.jpg"><img src="DSCF5076.jpg" decoding="async" alt="DSCF5076.jpg" width="3000" height="2000" style="--w:3000; --h:2000"></a>
       </div>
       <div class="item">
         <h3><a href="DSCF5362.jpg">DSCF5362.jpg</a> (1.48MB)</h3>
-        <a href="DSCF5362.jpg">
-          <img src="DSCF5362.jpg" decoding="async" alt="DSCF5362.jpg" width="3000" height="2000">
-        </a>
+        <a href="DSCF5362.jpg"><img src="DSCF5362.jpg" decoding="async" alt="DSCF5362.jpg" width="3000" height="2000" style="--w:3000; --h:2000"></a>
       </div>
     </div>
 

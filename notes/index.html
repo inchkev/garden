@@ -35,8 +35,8 @@
       max-width: 30em;
     }
     .item img, .item video {
-      width: auto; height: auto;
-      max-width: 24em; max-height: 24em;
+      width: min(24em, 24em * var(--w)/var(--h), 1px * var(--w));
+      height: auto;
     }
     .item audio {
       max-width: 18em;

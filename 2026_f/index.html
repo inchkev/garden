@@ -33,8 +33,8 @@
       max-width: 30em;
     }
     .item img, .item video {
-      width: auto; height: auto;
-      max-width: 24em; max-height: 24em;
+      width: min(24em, 24em * var(--w)/var(--h), 1px * var(--w));
+      height: auto;
     }
     .item audio {
       max-width: 18em;
@@ -69,9 +69,7 @@
     <div class="plantbed">
       <div class="item">
         <h3><a href="DSCF5637.jpg">DSCF5637.jpg</a> (2.75MB)</h3>
-        <a href="DSCF5637.jpg">
-          <img src="DSCF5637.jpg" decoding="async" alt="DSCF5637.jpg" width="3000" height="2000">
-        </a>
+        <a href="DSCF5637.jpg"><img src="DSCF5637.jpg" decoding="async" alt="DSCF5637.jpg" width="3000" height="2000" style="--w:3000; --h:2000"></a>
       </div>
     </div>
 
