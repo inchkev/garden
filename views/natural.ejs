@@ -27,9 +27,6 @@
       overflow-x: scroll;
     }
     main {
-      max-width: 100%;
-      box-sizing: border-box;
-      align-items: center;
       padding: 1.5em;
     }
     .plantbed {
@@ -37,7 +34,6 @@
       position: relative;
     }
     .item {
-      display: block;
       position: absolute;
       padding: 0em 1em;
       <%_ if (locals.textColor == 'white') { _%>
@@ -62,7 +58,7 @@
       font-weight: normal;
       color: #a33230;
     }
-    h1, h2, h3, h4, h5, h6, p, ul, ol, li, pre, code {
+    h1, h2, h3, h4, h5, h6, p, ul, ol, pre {
       margin: 0;
     }
     pre {
