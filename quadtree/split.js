@@ -1,3 +1,5 @@
+// mit license, 2026 kevin n chen
+
 const MIN_CELL = 1;
 
 const ROOT_EL = document.querySelector("main > div");
