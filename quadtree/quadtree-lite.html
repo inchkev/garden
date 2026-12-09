@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>quadtree</title>
+  <meta name="author" content="kevin n chen">
+  <meta name="description" content="quadtree">
+  <style>
+    :root {
+      --border-color: #90b184;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html, body, main {
+      height: 100%;
+      margin: 0;
+    }
+    main > div {
+      outline: 1px solid var(--border-color);
+      outline-offset: -1px;
+    }
+    div {
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      box-shadow: inset 0 0 0 0.5px var(--border-color);
+    }
+  </style>
+  <script src="split.js" defer></script>
+</head>
+
+<body>
+  <main>
+    <div></div>
+  </main>
+</body>
+
+</html>
