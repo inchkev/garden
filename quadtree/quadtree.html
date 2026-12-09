@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>quadtree</title>
+
+  <link rel="icon" type="image/png" href="">
+  <link rel="canonical" href="">
+  <meta name="author" content="">
+  <meta name="description" content="">
+
+  <style>
+    :root {
+      /* --border-color: #e9e9e9; */
+      --border-color: #90b184;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html, body, main {
+      height: 100%;
+      margin: 0;
+    }
+    main > div {
+      outline: 1px solid var(--border-color);
+      outline-offset: -1px;
+    }
+    div {
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+
+      box-shadow: inset 0 0 0 0.5px var(--border-color);
+      background: radial-gradient(
+        ellipse closest-side,
+        rgba(255, 255, 255, 0.2) 0%,
+        rgba(58, 146, 10, 0.3) 30%,
+        transparent 96%
+      );
+    }
+    @keyframes appear {
+      from {
+        opacity: 0.2;
+      }
+    }
+    div:empty {
+      animation: appear 275ms ease-out;
+    }
+  </style>
+  <script src="split.js" defer></script>
+</head>
+
+<body>
+  <main>
+    <div></div>
+  </main>
+</body>
+</html>
